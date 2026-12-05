@@ -21,3 +21,9 @@ Built an automated "Map Once, Comply Many" GRC control cross-walk engine that sa
 * `Multi_Framework_GRC_Control_Crosswalk.ipynb` — Full interactive Google Colab multi-framework GRC auditing pipeline.
 * `verified_controls_crosswalk.csv` — Controls verified with verbatim policy evidence across SOC 2, ISO 27001, NIST CSF 2.0, and NIST 800-53.
 * `grc_poam_gap_register.csv` — Plan of Action & Milestones (POA&M) gap register capturing partial gaps, audit exceptions, and GRC lead remediation notes.
+. Key Findings, Reasoning & Recommendations
+* **Finding 1 (Missing Real-Time Privileged Alerting):** While `FinLedger Cloud ERP` demonstrated immutable 90-day SIEM log storage, automated real-time alerting for privileged role changes remained unimplemented (`PARTIAL_GAP` across **SOC 2 CC7.2**, **ISO 27001 A.8.15**, and **NIST CSF 2.0 DE.CM-01**).
+ ## 4. Key Findings, Reasoning & Recommendations
+* **Finding 1 (Missing Real-Time Privileged Alerting):** While `FinLedger Cloud ERP` demonstrated immutable 90-day SIEM log storage, automated real-time alerting for privileged role changes remained unimplemented (`PARTIAL_GAP` across **SOC 2 CC7.2**, **ISO 27001 A.8.15**, and **NIST CSF 2.0 DE.CM-01**).
+  * **Reasoning & Recommendation:** Logged as `POAM_REMEDIATION_REQUIRED` (`POA&M-001`) requiring automated privileged-access alerts prior to the Q3 assurance audit.
+* **Finding 2 (Unverified Disaster Recovery Failover):** Cross-region database backups existed, but no formal Disaster Recovery failover test or tabletop exercise had been executed in the past 12 months (`NON_COMPLIANT_GAP` across **SOC 2 CC9.1** and **ISO 27001 A.5.29**).
